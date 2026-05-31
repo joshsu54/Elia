@@ -1,0 +1,21 @@
+{
+  "name": "桃園市偏鄉智慧藥局聯合調度系統",
+  "short_name": "SmartPharma",
+  "description": "提供偏鄉民眾慢箋預約與跨區即時調撥的智慧醫療平台",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3209/3209930.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3209/3209930.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
